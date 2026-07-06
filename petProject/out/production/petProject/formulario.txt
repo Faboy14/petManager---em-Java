@@ -1,0 +1,7 @@
+1 - Qual o nome e apelido do pet?
+2 - Qual o tipo do pet (Cachorro/Gato)?
+3 - Qual o sexo do animal (M/F)?
+4 - Qual endereço que ele foi encontrado? (Inserir no formato NºCASA - CIDADE - RUA - BAIRRO)
+5 - Qual a idade aproximada do pet? Use o formato IDADE-A se a idade for em anos ou IDADE-M se a idade for em meses.
+6 - Qual o peso aproximado do pet?
+7 - Qual a raça do pet?

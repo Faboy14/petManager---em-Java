@@ -1,0 +1,10 @@
+🟢 só limpa-se o buffer se a leitura anterior tiver sido um método que deixa o ENTER para trás (como nextInt(),
+nextDouble() ou next()). Se a leitura anterior foi um nextLine(), não .
+
+                        int escolha = scanner.nextInt(); // Deixa o \n no buffer
+                        scanner.nextLine(); // LIMPA O BUFFER
+
+🟢 Para interfaces de terminal (CLI), a estratégia mais segura que elimina 100% dos problemas de buffer é nunca usar nextInt()
+ ou next(). lê-se tudo usando nextLine() e converte para número quando necessário.
+
+🟢 Files.walk() + Files.isRegularFile() : boa combinação para percorrer arquivos.
